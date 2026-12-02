@@ -1,5 +1,7 @@
 # SON FENER
 
+🏆 **GameUp Türkiye · Games for Climate Game Jam (HP Türkiye & UNDP ICPSD, 30 Ekim–1 Kasım 2026): 250 proje arasından ilk 10**
+
 > *Karanlıkta tek bir ışık, onlarca hayat.*
 
 **Odak alanları:** Okyanuslar ve Denizler · İklim Değişikliği Odağında Eğitim · Yenilenebilir Enerji ve Sürdürülebilirlik
@@ -12,10 +14,13 @@ gemiyi ve denizi koruyabileceksin?
 
 ## Oyna
 
-- **Tarayıcıda:** itch.io sayfası (kurulum gerekmez)
-- **Windows:** `SonFener_Windows.zip` → `SonFener.exe`
-- **Mac:** `SonFener_Mac.zip` → uygulamaya sağ tık → Aç (ilk açılışta)
+- **Tarayıcıda (kurulum gerekmez):** https://nazife-fdnl.github.io/son-fener-web/
 - **Kaynak kod:** Godot 4.3+ → Import → `project.godot` → ▶
+
+<p align="center">
+  <img src="docs/baslik.jpg" width="49%" alt="Son Fener başlık ekranı" />
+  <img src="docs/oynanis.jpg" width="49%" alt="Son Fener oynanış" />
+</p>
 
 ## Kontroller
 
@@ -79,3 +84,7 @@ scripts/overlay.gd   fener, rüzgâr türbini, liman, kıyı, petrol lekeleri, y
 scripts/glow.gd      huzmenin parlaması
 scripts/hud.gd       arayüz, bilgi kartları, başlık ve oyun sonu ekranları
 ```
+
+## Lisans
+
+Kod MIT lisanslıdır, ayrıntılar için [LICENSE](LICENSE). Fontlar kendi lisanslarına (SIL Open Font License) tabidir.
